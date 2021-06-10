@@ -5,9 +5,9 @@
 You will find all of our documentation for the current release below and in the sidebar to the right. 
 
 * **Introduction**
-    * [About](https://github.com/hallamlab/reMap/wiki/1.-Introduction)- What is reMap?
-    * [Citation](https://github.com/hallamlab/reMap/wiki/1.-Introduction)- How should I cite it?
-    * [Contact](https://github.com/hallamlab/reMap/wiki/1.-Introduction)- Who should I contact in case of issues? 
+    * [About](https://github.com/hallamlab/reMap/wiki/1.-Introduction#about)- What is reMap?
+    * [Citation](https://github.com/hallamlab/reMap/wiki/1.-Introduction#citing)- How should I cite it?
+    * [Contact](https://github.com/hallamlab/reMap/wiki/1.-Introduction#contact-information)- Who should I contact in case of issues? 
     
 * **Installation**
     * [Installing reMap](https://github.com/hallamlab/reMap/wiki/2.-Installing-reMap)- How do I install reMap?
