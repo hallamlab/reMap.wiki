@@ -11,7 +11,7 @@ You will find all of our documentation for the current release below and in the 
     
 * **Installation**
     * [Installing reMap](https://github.com/hallamlab/reMap/wiki/2.-Installing-reMap)- How do I install reMap?
-    * [Installing dependencies](https://github.com/hallamlab/reMap/wiki/2.-Installing-reMap)- What sort of computer and packages are required to run reMap? 
+    * [Installing dependencies](https://github.com/hallamlab/reMap/wiki/2.-Installing-reMap#installing-dependencies)- What sort of computer and packages are required to run reMap? 
 
 * **Required files**
     * [Downloading files](https://github.com/hallamlab/reMap/wiki/3.-Download-files)- What files do I need for a successful run?
