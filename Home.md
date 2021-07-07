@@ -18,7 +18,7 @@ You will find all of our documentation for the current release below and in the 
 
 * **Quick start**
     * [Tutorial on the transformation process](https://github.com/hallamlab/reMap/wiki/4.-Tutorial-on-transformation-process)- How can I use reMap for relabeling?
-    * [Example usage](https://github.com/hallamlab/reMap/wiki/4.-Tutorial-on-transformation-process)- How do I run reMap?
+    * [Example usage](https://github.com/hallamlab/reMap/wiki/4.-Tutorial-on-transformation-process#examples)- How do I run reMap?
 
 * **Advanced usage**
     * [Preprocessing](https://github.com/hallamlab/reMap/wiki/5.-Advanced-usage)- How can I generate specific files of my choice?
