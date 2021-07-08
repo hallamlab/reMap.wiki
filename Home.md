@@ -21,8 +21,8 @@ You will find all of our documentation for the current release below and in the 
     * [Example usage](https://github.com/hallamlab/reMap/wiki/4.-Tutorial-on-transformation-process#examples)- How do I run reMap?
 
 * **Advanced usage**
-    * [Preprocessing](https://github.com/hallamlab/reMap/wiki/5.-Advanced-usage)- How can I generate specific files of my choice?
-    * [Training](https://github.com/hallamlab/reMap/wiki/5.-Advanced-usage)- How can I train reMap to my specifications? 
+    * [Preprocessing](https://github.com/hallamlab/reMap/wiki/5.-Advanced-usage#preprocessing)- How can I generate specific files of my choice?
+    * [Training](https://github.com/hallamlab/reMap/wiki/5.-Advanced-usage#training)- How can I train reMap to my specifications? 
 
 
 **[Glossary](https://github.com/hallamlab/reMap/wiki/6.-Glossary)** **[In Progress]**
