@@ -24,8 +24,7 @@ You will find all of our documentation for the current release below and in the 
     * [Preprocessing](https://github.com/hallamlab/reMap/wiki/5.-Advanced-usage#preprocessing)- How can I generate specific files of my choice?
     * [Training](https://github.com/hallamlab/reMap/wiki/5.-Advanced-usage#training)- How can I train reMap to my specifications? 
 
-
-**[Glossary](https://github.com/hallamlab/reMap/wiki/6.-Glossary)** **[In Progress]**
+* **[Glossary](https://github.com/hallamlab/reMap/wiki/6.-Glossary)**- Definitions of a list of concepts.
 
 
 Don't see what you're looking for? Create an issue using the GitHub issue tracker.
